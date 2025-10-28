@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+svg {
+    background-color: #f9f9f9;
+}
+
+.bar {
+    fill: steelblue;
+}
+
+.axis-label {
+    font-size: 14px;
+    fill: black;
+}
+
+.year-text {
+    font-size: 40px;
+    font-weight: bold;
+    fill: gray;
+}
